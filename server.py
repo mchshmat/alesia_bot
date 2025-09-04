@@ -7,7 +7,7 @@ from telegram.ext import Application, ApplicationBuilder
 
 # === ENV ===
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
-WEBHOOK_PATH = os.environ.get("WEBHOOK_PATH", "/webhook")  # напр. /webhook/bot-a
+WEBHOOK_PATH = os.environ.get("WEBHOOK_PATH", "/webhook")  # напр. /webhook/alesia
 
 if not TOKEN:
     print("FATAL: TELEGRAM_BOT_TOKEN is missing", file=sys.stderr)
